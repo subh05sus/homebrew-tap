@@ -56,10 +56,10 @@ end
 class Motionmaxxing < Formula
   desc "Raw talking-head take in, finished short-form video out, on your own Claude plan"
   homepage "https://github.com/subh05sus/motionmaxxing-releases"
-  url "https://marlicut.com/api/download/1.25.2/motionmaxxing-1.25.2-macos-arm64.tar.gz",
+  url "https://marlicut.com/api/download/1.25.3/motionmaxxing-1.25.3-macos-arm64.tar.gz",
       using: MotionmaxxingDownloadStrategy
-  version "1.25.2" # said, not read from the url: brew takes the 64 of arm64 for the version
-  sha256 "12e7e905a36d0a5091b169da0eaae6df61ce69070aa63d9d03b16fe2fa59e3af"
+  version "1.25.3" # said, not read from the url: brew takes the 64 of arm64 for the version
+  sha256 "97380e9c8867ad01143f6e4028f8bbbc3ad7957700c48548bec5b0fb750bf953"
   license :cannot_represent
 
   depends_on arch: :arm64
